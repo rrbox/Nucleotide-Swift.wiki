@@ -14,6 +14,8 @@ let rna = dna.transcribed() // "RNA: AUGCAUGC"
 
 // 配列の相補鎖を作成
 let s = dna.complementaryStrand() // "DNA: TACGTACG"
+// RNA も可能
+dna.complementaryStrand(typeOf: RNA.self) // "DNA: UACGUACG"
 ```
 
 ## RNA 配列
