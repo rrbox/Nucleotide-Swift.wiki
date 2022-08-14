@@ -18,9 +18,20 @@ let gc = dna.contentTotal([.g, .c]) // 4
 let rna = dna.transcribed() // "RNA: AUGCAUGC"
 ```
 
-### DNA 配列の相補鎖を作成
+### 配列の相補鎖を作成
 
 ```swift
 let s = dna.complementaryStrand() // "DNA: TACGTACG"
 ```
 
+## RNA 配列の定義
+
+```swift
+let rna: BaseSequence<RNA> = "AUGCAUGC"
+```
+
+### RNA の cDNA を生成
+
+```swift
+let cDNA = rna.complementaryStrand(typeOf: DNA.self) // "DNA: TACGTACG"
+```
