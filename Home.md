@@ -22,6 +22,9 @@ let s = dna.complementaryStrand() // "DNA: TACGTACG"
 // 宣言
 let rna: BaseSequence<RNA> = "AUGCAUGC"
 
+// 配列の相補鎖を作成
+let s = rna.complementaryStrand() // "RNA: UACGUACG"
+
 // RNA の cDNA を生成
 let cDNA = rna.complementaryStrand(typeOf: DNA.self) // "DNA: TACGTACG"
 ```
