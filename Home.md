@@ -1,37 +1,27 @@
 まだ開発中です. 現在実装されている機能だけ紹介します.
 
-## DNA 配列の定義
+## DNA 配列
 
 ```swift
+// 宣言
 let dna: BaseSequence<DNA> = "ATGCATGC"
-```
 
-### GC 含有量を計算
-
-```swift
+// GC 含有量を計算
 let gc = dna.contentTotal([.g, .c]) // 4
-```
 
-### DNA 配列から RNA 配列に転写
-
-```swift
+// DNA 配列から RNA 配列に転写
 let rna = dna.transcribed() // "RNA: AUGCAUGC"
-```
 
-### 配列の相補鎖を作成
-
-```swift
+// 配列の相補鎖を作成
 let s = dna.complementaryStrand() // "DNA: TACGTACG"
 ```
 
-## RNA 配列の定義
+## RNA 配列
 
 ```swift
+// 宣言
 let rna: BaseSequence<RNA> = "AUGCAUGC"
-```
 
-### RNA の cDNA を生成
-
-```swift
+// RNA の cDNA を生成
 let cDNA = rna.complementaryStrand(typeOf: DNA.self) // "DNA: TACGTACG"
 ```
