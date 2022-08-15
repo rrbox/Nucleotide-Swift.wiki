@@ -1,5 +1,11 @@
 It is still under development. Only the currently implemented features are introduced here.
 
+## Usage
+
+```swift
+import Nucleotide
+```
+
 ## DNA sequence
 
 ```swift
