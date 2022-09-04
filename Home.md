@@ -2,11 +2,13 @@ Still under development. Only the currently implemented features are introduced 
 
 ## Usage
 
+### Import
+
 ```swift
 import Nucleotide
 ```
 
-## DNA sequence
+### Use DNA sequence
 
 ```swift
 // declaration
@@ -19,12 +21,12 @@ let gc = dna.contentTotal([.g, .c]) // 4
 let rna = dna.transcribed() // "RNA: AUGCAUGC"
 
 // Create a complementary strand of the sequence
-let s = dna.complementaryStrand() // "DNA: TACGTACG"
+let s = dna.complementaryStrand() // "DNA: CGATCGAT"
 // RNA sequences are also possible
-dna.complementaryStrand(typeOf: RNA.self) // "DNA: UACGUACG"
+dna.complementaryStrand(typeOf: RNA.self) // "DNA: GCAUGCAU"
 ```
 
-## RNA sequence
+### Use RNA sequence
 
 ```swift
 // declaration
@@ -34,8 +36,8 @@ let rna: BaseSequence<RNA> = "AUGCAUGC"
 let gc = rna.contentTotal([.g, .c]) // 4
 
 // Create a complementary strand of the sequence
-let s = rna.complementaryStrand() // "RNA: UACGUACG"
+let s = rna.complementaryStrand() // "RNA: GCAUGCAU"
 
 // Generate cDNA of RNA
-let cDNA = rna.complementaryStrand(typeOf: DNA.self) // "DNA: TACGTACG"
+let cDNA = rna.complementaryStrand(typeOf: DNA.self) // "DNA: GCATCGAT"
 ```
